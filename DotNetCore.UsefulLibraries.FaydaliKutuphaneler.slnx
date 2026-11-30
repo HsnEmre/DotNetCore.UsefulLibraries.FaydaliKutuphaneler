@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="FluentValidation.App/FluentValidation.App.csproj" Id="d8f5d503-787f-473a-9e57-879e862c7558" />
+  <Project Path="RateLimiting/RateLimiting.csproj" Id="377261e0-0475-48dc-b094-2b837f460a72" />
   <Project Path="Solid.App/Solid.App.csproj" />
 </Solution>
